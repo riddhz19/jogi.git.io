@@ -8,7 +8,7 @@ export const FOOD_ITEMS: FoodItem[] = [
     ingredients: ["Gram flour", "Sugar", "Lemon", "Curry leaves"],
     pricePerKg: 20,
     category: 'Khaman',
-    image: "/img/nk.jpg"
+    image: "img/nk.jpg"
   },
   {
     id: '2',
@@ -17,7 +17,7 @@ export const FOOD_ITEMS: FoodItem[] = [
     ingredients: ["Chana dal", "Green chili", "Ginger", "Asafoetida"],
     pricePerKg: 13,
     category: 'Khaman',
-    image: "/img/vk.jpg"
+    image: "img/vk.jpg"
   },
   {
     id: '3',
@@ -26,7 +26,7 @@ export const FOOD_ITEMS: FoodItem[] = [
     ingredients: ["Rice", "Urad dal", "Pepper", "Ginger"],
     pricePerKg: 15,
     category: 'Dhokla',
-    image: "/img/wd.jpg"
+    image: "img/wd.jpg"
   },
   {
     id: '4',
@@ -35,7 +35,7 @@ export const FOOD_ITEMS: FoodItem[] = [
     ingredients: ["White dhokla batter", "Mint chutney", "Garlic"],
     pricePerKg: 20,
     category: 'Dhokla',
-    image: "/img/sd.jpg"
+    image: "img/sd.jpg"
   },
   {
     id: '5',
@@ -44,7 +44,7 @@ export const FOOD_ITEMS: FoodItem[] = [
     ingredients: ["Split gram dal", "Oil", "Locho masala", "Butter"],
     pricePerKg: 25,
     category: 'Snacks',
-    image: "/img/sl.jpg"
+    image: "img/sl.jpg"
   },
   {
     id: '6',
@@ -53,7 +53,7 @@ export const FOOD_ITEMS: FoodItem[] = [
     ingredients: ["Besan", "Buttermilk", "Coconut", "Mustard seeds"],
     pricePerKg: 20,
     category: 'Snacks',
-    image: "/img/kha.jpg"
+    image: "img/kha.jpg"
   },
   {
     id: '7',
@@ -62,7 +62,7 @@ export const FOOD_ITEMS: FoodItem[] = [
     ingredients: ["Colocasia leaves", "Tamarind", "Jaggery", "Besan"],
     pricePerKg: 30,
     category: 'Snacks',
-    image: "/img/ptr.jpg"
+    image: "img/ptr.jpg"
   },
   {
     id: '8',
@@ -71,7 +71,7 @@ export const FOOD_ITEMS: FoodItem[] = [
     ingredients: ["Refined flour", "Saffron", "Curd", "Sugar"],
     pricePerKg: 20,
     category: 'Sweets',
-    image: "/img/jl.jpg"
+    image: "img/jl.jpg"
   }
 ];
 
